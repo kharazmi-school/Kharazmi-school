@@ -1,0 +1,368 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07152f">
+<meta name="description" content="وب‌سایت دبیرستان خوارزمی؛ علم، اندیشه و آینده">
+<title>دبیرستان خوارزمی | Kharazmi School</title>
+
+<style>
+:root{
+--bg:#061329;
+--bg2:#0b1d39;
+--card:#102747;
+--blue:#39b9ff;
+--purple:#9274ff;
+--gold:#f4c76b;
+--text:#f3f6ff;
+--muted:#bdcbe0;
+--border:rgba(130,180,255,.2);
+}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{
+font-family:Tahoma,Arial,sans-serif;
+background:
+radial-gradient(circle at 15% 10%,#152b58,transparent 30%),
+radial-gradient(circle at 85% 40%,#211b50,transparent 28%),
+var(--bg);
+color:var(--text);
+line-height:2;
+}
+a{color:inherit;text-decoration:none}
+.container{width:90%;max-width:1150px;margin:auto}
+header{
+position:sticky;top:0;z-index:100;
+background:rgba(5,17,39,.96);
+backdrop-filter:blur(14px);
+border-bottom:1px solid var(--border);
+}
+.nav{
+min-height:75px;display:flex;align-items:center;
+justify-content:space-between;gap:18px;
+flex-wrap:wrap;padding:12px 0;
+}
+.logo{color:var(--gold);font-size:21px;font-weight:bold}
+.logo small{display:block;font-size:10px;letter-spacing:2px;direction:ltr}
+.menu{display:flex;flex-wrap:wrap;gap:14px;list-style:none;font-size:13px}
+.menu a{color:var(--muted);transition:.2s}
+.menu a:hover{color:var(--blue)}
+.hero{
+min-height:550px;display:grid;
+grid-template-columns:1.2fr .8fr;
+align-items:center;gap:40px;padding:65px 0;
+}
+.eyebrow{color:var(--blue);font-size:14px}
+h1{font-size:clamp(32px,5vw,55px);line-height:1.5;margin:12px 0}
+h1 span{color:var(--gold)}
+.hero p{color:var(--muted);margin-bottom:25px}
+.btn{
+display:inline-block;
+background:linear-gradient(110deg,#168bd5,#7655d9);
+color:white;padding:10px 24px;border-radius:12px;
+font-weight:bold;transition:.2s;border:0;cursor:pointer;
+}
+.btn:hover{transform:translateY(-3px)}
+.portrait{
+width:min(330px,100%);aspect-ratio:4/5;margin:auto;
+overflow:hidden;border-radius:25px;border:2px solid var(--gold);
+background:var(--card);box-shadow:0 0 45px rgba(57,185,255,.18);
+}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.credit{text-align:center;font-size:10px;color:var(--muted);margin-top:8px}
+.credit a{color:var(--blue);text-decoration:underline}
+section{padding:75px 0;border-top:1px solid var(--border)}
+.section-title{text-align:center;margin-bottom:35px}
+.section-title h2{color:var(--gold);font-size:28px}
+.section-title p{color:var(--muted);font-size:13px}
+.about-text{max-width:850px;margin:auto;text-align:center;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{
+background:linear-gradient(145deg,#143153,#0b1d39);
+border:1px solid var(--border);border-radius:18px;
+padding:23px;transition:.2s;
+}
+.card:hover{transform:translateY(-5px);border-color:var(--blue)}
+.symbol{font-size:30px}
+.card h3{color:var(--blue);font-size:18px;margin:8px 0}
+.card p{color:var(--muted);font-size:13px}
+.notice{
+max-width:850px;margin:auto;text-align:center;
+background:rgba(57,185,255,.07);
+padding:25px;border:1px solid var(--border);border-radius:18px;
+color:var(--muted);
+}
+.notice strong{color:var(--gold)}
+.news-date{font-size:11px;color:var(--gold);margin-bottom:8px}
+.contact{text-align:center;color:var(--muted)}
+footer{
+background:#040d1d;text-align:center;padding:35px;
+color:var(--muted);font-size:13px;
+}
+footer strong{display:block;color:var(--gold);font-size:20px}
+.top-link{
+position:fixed;bottom:20px;left:20px;
+background:#174d80;color:white;padding:9px 14px;
+border-radius:12px;z-index:50;
+}
+@media(max-width:800px){
+.hero{grid-template-columns:1fr;text-align:center}
+.grid{grid-template-columns:repeat(2,1fr)}
+.nav{justify-content:center}
+.menu{justify-content:center}
+}
+@media(max-width:520px){
+.grid{grid-template-columns:1fr}
+.menu{gap:9px;font-size:11px}
+.hero{padding:45px 0}
+.section-title h2{font-size:24px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container nav">
+<a href="#home" class="logo">
+دبیرستان خوارزمی
+<small>KHARAZMI HIGH SCHOOL</small>
+</a>
+<ul class="menu">
+<li><a href="#home">خانه</a></li>
+<li><a href="#about">درباره ما</a></li>
+<li><a href="#teachers">معلمان</a></li>
+<li><a href="#honors">افتخارات</a></li>
+<li><a href="#homework">تکالیف</a></li>
+<li><a href="#education">آموزش</a></li>
+<li><a href="#news">اخبار</a></li>
+<li><a href="#contact">ارتباط</a></li>
+</ul>
+</div>
+</header>
+
+<main>
+
+<!-- صفحه اصلی -->
+<div class="container hero" id="home">
+<div>
+<div class="eyebrow">علم، اندیشه، آینده</div>
+<h1>به دنیای دانش<br><span>خوارزمی</span> خوش آمدید</h1>
+<p>
+جایی برای یادگیری، خلاقیت و ساختن آینده‌ای روشن.
+در دبیرستان خوارزمی هر روز فرصتی تازه برای پیشرفت
+و کشف توانایی‌هاست.
+</p>
+<a href="#about" class="btn">آشنایی با مدرسه</a>
+</div>
+
+<div>
+<div class="portrait">
+<img
+src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Al-Khwarizmi.jpg"
+alt="پرتره هنری محمد بن موسی خوارزمی">
+</div>
+<div class="credit">
+تصویر هنری خوارزمی: Muntadher Saleh |
+<a href="https://commons.wikimedia.org/wiki/File:Al-Khwarizmi.jpg"
+target="_blank" rel="noopener">منبع تصویر</a> |
+CC BY-SA 4.0
+</div>
+</div>
+</div>
+
+<!-- درباره مدرسه -->
+<section id="about">
+<div class="container">
+<div class="section-title">
+<h2>درباره دبیرستان خوارزمی</h2>
+<p>آموزش امروز، ساختن فردا</p>
+</div>
+<div class="about-text">
+<p>
+دبیرستان خوارزمی محیطی برای رشد علمی، پرورش استعدادها
+و تقویت خلاقیت دانش‌آموزان است.
+هدف ما ایجاد فضایی پویا برای یادگیری، مسئولیت‌پذیری
+و آماده شدن برای آینده است.
+در این مدرسه تلاش می‌کنیم علم را با تفکر و تجربه همراه کنیم.
+</p>
+</div>
+</div>
+</section>
+
+<!-- معلمان -->
+<section id="teachers">
+<div class="container">
+<div class="section-title">
+<h2>معلمان و کادر آموزشی</h2>
+<p>همراهان مسیر یادگیری</p>
+</div>
+<div class="grid">
+<div class="card">
+<div class="symbol">👨‍🏫</div>
+<h3>مدیریت مدرسه</h3>
+<p>اطلاعات مدیریت مدرسه در این قسمت قرار می‌گیرد.</p>
+</div>
+<div class="card">
+<div class="symbol">📘</div>
+<h3>دبیران آموزشی</h3>
+<p>معرفی دبیران و درس‌های تدریسی آن‌ها.</p>
+</div>
+<div class="card">
+<div class="symbol">🎓</div>
+<h3>معاونان مدرسه</h3>
+<p>معرفی کادر اجرایی و آموزشی مدرسه.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- افتخارات -->
+<section id="honors">
+<div class="container">
+<div class="section-title">
+<h2>افتخارات و دستاوردها</h2>
+<p>مسیر موفقیت با تلاش ساخته می‌شود</p>
+</div>
+<div class="grid">
+<div class="card">
+<div class="symbol">🏆</div>
+<h3>افتخارات علمی</h3>
+<p>معرفی رتبه‌ها و موفقیت‌های علمی دانش‌آموزان.</p>
+</div>
+<div class="card">
+<div class="symbol">🔬</div>
+<h3>پژوهش و نوآوری</h3>
+<p>نمایش دستاوردهای پژوهشی و پروژه‌های دانش‌آموزی.</p>
+</div>
+<div class="card">
+<div class="symbol">🥇</div>
+<h3>مسابقات و جشنواره‌ها</h3>
+<p>معرفی موفقیت‌های فرهنگی، هنری و ورزشی.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- تکالیف -->
+<section id="homework">
+<div class="container">
+<div class="section-title">
+<h2>بخش تکالیف دانش‌آموزان</h2>
+<p>پیگیری فعالیت‌های درسی</p>
+</div>
+<div class="grid">
+<div class="card">
+<div class="symbol">📝</div>
+<h3>تکالیف روزانه</h3>
+<p>اطلاع‌رسانی تکالیف و تمرین‌های روزانه کلاس‌ها.</p>
+</div>
+<div class="card">
+<div class="symbol">📚</div>
+<h3>پروژه‌های درسی</h3>
+<p>معرفی پروژه‌ها و فعالیت‌های پژوهشی دانش‌آموزان.</p>
+</div>
+<div class="card">
+<div class="symbol">📅</div>
+<h3>برنامه امتحانات</h3>
+<p>اطلاع‌رسانی برنامه آزمون‌ها و ارزیابی‌های مدرسه.</p>
+</div>
+</div>
+<div class="notice" style="margin-top:25px">
+<strong>توجه:</strong>
+این بخش فعلاً نمایشی است. برای ثبت تکالیف،
+ارسال پاسخ و ورود دانش‌آموزان باید سامانه و پایگاه داده امن راه‌اندازی شود.
+</div>
+</div>
+</section>
+
+<!-- آموزش -->
+<section id="education">
+<div class="container">
+<div class="section-title">
+<h2>مرکز آموزش و یادگیری</h2>
+<p>دانش، فراتر از کلاس درس</p>
+</div>
+<div class="grid">
+<div class="card">
+<div class="symbol">💻</div>
+<h3>آموزش دیجیتال</h3>
+<p>منابع و مطالب کمک‌آموزشی برای یادگیری بهتر.</p>
+</div>
+<div class="card">
+<div class="symbol">🧪</div>
+<h3>علوم و آزمایشگاه</h3>
+<p>آشنایی با تجربه‌های علمی و فعالیت‌های آزمایشگاهی.</p>
+</div>
+<div class="card">
+<div class="symbol">🧠</div>
+<h3>مهارت‌های فکری</h3>
+<p>تقویت خلاقیت، تفکر انتقادی و حل مسئله.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- اخبار -->
+<section id="news">
+<div class="container">
+<div class="section-title">
+<h2>آخرین اخبار مدرسه</h2>
+<p>رویدادها و اطلاعیه‌های دبیرستان خوارزمی</p>
+</div>
+<div class="grid">
+<div class="card">
+<div class="symbol">📢</div>
+<div class="news-date">اطلاعیه مدرسه</div>
+<h3>اخبار و اطلاعیه‌ها</h3>
+<p>اخبار رسمی مدرسه در این قسمت منتشر خواهد شد.</p>
+</div>
+<div class="card">
+<div class="symbol">🎉</div>
+<div class="news-date">رویدادهای مدرسه</div>
+<h3>برنامه‌های فرهنگی</h3>
+<p>گزارش مراسم‌ها و برنامه‌های فرهنگی و آموزشی.</p>
+</div>
+<div class="card">
+<div class="symbol">🌟</div>
+<div class="news-date">فعالیت دانش‌آموزان</div>
+<h3>خبرهای موفقیت</h3>
+<p>معرفی فعالیت‌ها و دستاوردهای دانش‌آموزان.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ارتباط -->
+<section id="contact">
+<div class="container">
+<div class="section-title">
+<h2>ارتباط با دبیرستان خوارزمی</h2>
+<p>راه‌های ارتباطی مدرسه</p>
+</div>
+<div class="notice">
+<p>برای دریافت اطلاعات بیشتر و ارتباط با مدرسه،
+از طریق مدیریت دبیرستان اقدام کنید.</p>
+<p style="margin-top:10px">
+<strong>دبیرستان خوارزمی</strong>
+</p>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="container">
+<strong>دبیرستان خوارزمی</strong>
+<p>علم، اندیشه، آینده</p>
+<p>تمامی حقوق این وب‌سایت متعلق به دبیرستان خوارزمی است.</p>
+<p>© Kharazmi High School</p>
+</div>
+</footer>
+
+<a href="#home" class="top-link">↑ بالا</a>
+
+</body>
+</html>
